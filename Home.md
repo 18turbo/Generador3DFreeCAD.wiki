@@ -6,4 +6,4 @@ La versión actual del script es la **0.0.9**.
 
 Es una versión **BETA** en desarrollo, pero la considero muy funcional.
 
-[Qué es](ttps://github.com/18turbo/Generador3DFreeCAD/wiki/Qué_es)
+[Qué es](https://github.com/18turbo/Generador3DFreeCAD/wiki/Qu%C3%A9-es)
