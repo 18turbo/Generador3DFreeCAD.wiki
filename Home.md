@@ -5,3 +5,5 @@ Esta es la Wiki del Script (Macro) para FreeCAD: Generador3D
 La versión actual del script es la **0.0.9**.
 
 Es una versión **BETA** en desarrollo, pero la considero muy funcional.
+
+[Qué es](ttps://github.com/18turbo/Generador3DFreeCAD/wiki/Quees)
