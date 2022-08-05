@@ -21,7 +21,7 @@ Desde la versión 0.0.11BETA, se incluye una tolerancia 3D que está **predefini
 Si una vista se asigna de forma equivocada (por ejemplo, una vista en Planta se asigna a un frontal), aunque hace la operación, el resultado no será correcto. Esto, por el momento no está depurado. Este script es una versión BETA. No usar sin la pertinente copia de seguridad de los modelos a realizar.
 
 
-### Vídeo de funcionamiento:
+## Vídeo de funcionamiento:
 
 
 [![Vídeo de Youtube](https://i9.ytimg.com/vi/wODulASYc_s/maxresdefault.jpg?time=1659626400000&sqp=CKDHr5cG&rs=AOn4CLB4iP9ExX4EKld1cP8v3efhnbHfhg)](https://www.youtube.com/watch?v=wODulASYc_s )
