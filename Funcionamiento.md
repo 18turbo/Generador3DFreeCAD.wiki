@@ -10,6 +10,10 @@ Cuando termine, pulse "OK", lo que generará el objeto sólido en 3D.
 
 Si solo ha creado dos bocetos para dos vistas, deje la tercera vista (sea cual sea) sin activar (sin acivar ningún sketch).
 
+## TOLERANCIA 3D
+
+Desde la versión 0.0.11BETA, se incluye una tolerancia 3D que está **predefinida en 0.01 mm**. Puede dejarse a 0 o un valor superiora cero y menor a 100. El valor por defecto es el adecuado y en la mayoría de los casos esta tolerancia no afecta al resultado final. Solo en algunas formas, el valor 0 podría dar fallo en las operaciones booleanas. Los demás valores positivos NO deberían afectar a la pieza final.
+
 
 
 **Notas:** Si una vista se asigna de forma equivocada (por ejemplo, una vista en Planta se asigna a un frontal), aunque hace la operación, el resultado no será correcto. Esto, por el momento no está depurado. Este script es una versión BETA. No usar sin la pertinente copia de seguridad de los modelos a realizar.
