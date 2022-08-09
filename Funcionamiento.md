@@ -10,7 +10,13 @@ Cuando termine, pulse "OK", lo que generará el objeto sólido en 3D.
 
 Si solo ha creado dos bocetos para dos vistas, deje la tercera vista (sea cual sea) sin activar (sin acivar ningún sketch).
 
-## TOLERANCIA 3D
+Las vistas se quedan ocultas.
+
+## Crear Carpeta automáticamente para vistas
+
+Desde la versión 0.0.12BETA, se incluye un casilla (que está marcada por defecto). Si se mantiene marcada, cuando se pulsa "OK" se creará automáticamente una carpeta donde guardará las vistas de la pieza.
+
+## Tolerancia 3D
 
 Desde la versión 0.0.11BETA, se incluye una tolerancia 3D que está **predefinida en 0.01 mm**. Puede dejarse a 0 o un valor superiora cero y menor a 100. El valor por defecto es el adecuado y en la mayoría de los casos esta tolerancia no afecta al resultado final. Solo en algunas formas, el valor 0 podría dar fallo en las operaciones booleanas. Los demás valores positivos NO deberían afectar a la pieza final.
 
