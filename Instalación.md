@@ -1,6 +1,6 @@
 ### Instalación detallada
 
-1. Copia todo el contenido a tu ordenador, en la carpeta "macros" de tu FreeCAD.
+1. Copia todo el contenido de este script (macro) a tu ordenador, en la carpeta "macros" de tu FreeCAD.
 **NOTA:** Para saber la carpeta "macros" de tu FreeCAD, ve a **Editar --> Preferencias**. Luego pincha en la izquierda "General". Después pincha en la pestaña Macros y mira "Ruta de la macro".
 2. Abre FreeCAD (si no lo has hecho). En el menú superior, pincha en **Macro --> Macros...**
 3. En la ventana que aparece, pincha en el botón de la derecha "Crear"
