@@ -3,9 +3,9 @@ Para actualizar una versión anterior a la actual:
 * Abre FreeCAD
 * Pincha en el menú superior **Macro --> Macros...**
 * En la nueva ventana, selecciona la macro que quieras actualizar en la parte de la izquierda.
-* En la parte de la derecha, pincha el botón Editar.
-* Selecciona todo el código y bórralo. Para ello, normalmente puedes usar el atajo de teclado CTRL - A, y luego la tecla SUPR
-* Abre el archivo nuevo con cualquier editor de textos, y copia todo el código, normalmente con el atajo de teclado CTRL - C
-* Ve de nuevo a FreeCAD (donde habías borrado el código) y pega el contenido nuevo, normalmente con el atajo de teclado CTRL - V
-* Guarda la macro, normalmente con el atajo de teclado CTRL - S
+* En la parte de la derecha, pincha el botón **Editar**.
+* Selecciona todo el código y bórralo. Para ello, normalmente puedes usar el atajo de teclado **CTRL - A**, y luego la tecla **SUPR**
+* Abre el archivo nuevo con cualquier editor de textos, y copia todo el código, normalmente con el atajo de teclado **CTRL - C**
+* Ve de nuevo a FreeCAD (donde habías borrado el código) y pega el contenido nuevo, normalmente con el atajo de teclado **CTRL - V**
+* Guarda la macro, normalmente con el atajo de teclado **CTRL - S**
 * Reinicia FreeCAD, o algún banco de trabajo para que los cambios tengan efecto.
