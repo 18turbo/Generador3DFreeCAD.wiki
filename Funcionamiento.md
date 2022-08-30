@@ -12,6 +12,10 @@ Si solo ha creado dos bocetos para dos vistas, deje la tercera vista (sea cual s
 
 Las vistas se quedan ocultas.
 
+## Offset y Longitud en cada vista
+
+Cada extrusión (en cada vista) puede controlarse mediante un offset (es decir, una separación inicial de la extrusión), y una longitud (es decir, el recorrido de extrusión definido)
+
 ## Crear Carpeta automáticamente para vistas
 
 Desde la versión 0.0.12BETA, se incluye un casilla (que está marcada por defecto). Si se mantiene marcada, cuando se pulsa "OK" se creará automáticamente una carpeta donde guardará las vistas de la pieza.
