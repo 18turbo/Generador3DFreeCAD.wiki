@@ -20,10 +20,12 @@ Cada extrusión (en cada vista) puede controlarse mediante un offset (es decir, 
 
 Desde la versión 0.0.12BETA, se incluye un casilla (que está marcada por defecto). Si se mantiene marcada, cuando se pulsa "OK" se creará automáticamente una carpeta donde guardará las vistas de la pieza.
 
+
 ## Tolerancia 3D
 
 Desde la versión 0.0.11BETA, se incluye una tolerancia 3D que está **predefinida en 0.01 mm**. Puede dejarse a 0 o un valor superiora cero y menor a 100. El valor por defecto es el adecuado y en la mayoría de los casos esta tolerancia no afecta al resultado final. Solo en algunas formas, el valor 0 podría dar fallo en las operaciones booleanas. Los demás valores positivos NO deberían afectar a la pieza final.
 
+Cuando se introduce una longitud determinada en las vistas, se recomienda poner la tolerancia 3D a 0. Pero si se hace una extrusión "normal" (sin offset ni longitud) se recomienda una tolerancia de 0,01 o mayor.
 
 
 ## Notas de funcionamiento
