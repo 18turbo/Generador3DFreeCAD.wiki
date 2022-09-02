@@ -21,6 +21,11 @@ Cada extrusión (en cada vista) puede controlarse mediante un offset (es decir, 
 Desde la versión 0.0.12BETA, se incluye un casilla (que está marcada por defecto). Si se mantiene marcada, cuando se pulsa "OK" se creará automáticamente una carpeta donde guardará las vistas de la pieza.
 
 
+## Ocultar vistas al generar el sólido
+
+Por defecto esta casilla en el Generador 3D estará activa. Si se mantiene, ocultará las vistas una vez generado correctamente el sólido. Si se desmarca, el script mantendrá el estado de las vistas tal cual está.
+
+
 ## Tolerancia 3D
 
 Desde la versión 0.0.11BETA, se incluye una tolerancia 3D que está **predefinida en 0.01 mm**. Puede dejarse a 0 o un valor superiora cero y menor a 100. El valor por defecto es el adecuado y en la mayoría de los casos esta tolerancia no afecta al resultado final. Solo en algunas formas, el valor 0 podría dar fallo en las operaciones booleanas. Los demás valores positivos NO deberían afectar a la pieza final.
