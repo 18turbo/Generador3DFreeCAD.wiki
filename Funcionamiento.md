@@ -18,7 +18,7 @@ Cada extrusión (en cada vista) puede controlarse mediante un offset (es decir, 
 
 ## Crear Carpeta automáticamente para vistas
 
-Desde la versión 0.0.12BETA, se incluye un casilla (que está marcada por defecto). Si se mantiene marcada, cuando se pulsa "OK" se creará automáticamente una carpeta donde guardará las vistas de la pieza.
+Desde la versión 0.0.12BETA, se incluye un casilla (que está marcada por defecto). Si se mantiene marcada, cuando se pulsa "OK" se creará automáticamente una carpeta donde guardará las vistas de la pieza. Esta opción se incorporó en la versión 0.0.16 BETA del proyecto.
 
 
 ## Ocultar vistas al generar el sólido
